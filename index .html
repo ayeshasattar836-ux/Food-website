@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Foodie Hub - Food Website</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>🍔 Foodie Hub</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#delivery">Delivery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+
+        <h2>Welcome to Foodie Hub</h2>
+
+        <p>Delicious Food, Happy Mood!</p>
+
+        <p>Enjoy fresh and tasty food at affordable prices.</p>
+
+        <a href="#menu" class="btn">Order Now</a>
+
+    </section>
+
+
+    <!-- Food Menu Section -->
+    <section id="menu">
+
+        <h2>Our Food Menu</h2>
+
+        <div class="food-container">
+
+            <!-- Burger -->
+            <div class="food-card">
+
+                <img src="food.jpg" alt="Burger">
+
+                <h3>Italian Cuisine</h3>
+
+                <p>Rs. 450</p>
+
+                <button onclick="addToCart('Burger', 450)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Pizza -->
+            <div class="food-card">
+
+                <img src="pizza.jpg" alt="Pizza">
+
+                <h3>Pizza</h3>
+
+                <p>Rs. 1200</p>
+
+                <button onclick="addToCart('Pizza', 1200)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Special Food -->
+            <div class="food-card">
+
+                <img src="food.jpg.jpeg" alt="Special Food">
+
+                <h3>Special Food</h3>
+
+                <p>Rs. 550</p>
+
+                <button onclick="addToCart('Special Food', 550)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Shopping Cart -->
+        <h3 id="cart">
+            Your Cart: 0 items | Total: Rs. 0
+        </h3>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about">
+
+        <h2>About Us</h2>
+
+        <p>
+            Foodie Hub provides fresh, delicious and
+            quality food for our customers.
+            Our goal is to make every meal special.
+        </p>
+
+        <img src="our clients.jpg"
+             alt="Our Clients"
+             class="about-image">
+
+    </section>
+
+
+    <!-- Delivery Section -->
+    <section id="delivery">
+
+        <h2>Fast Home Delivery</h2>
+
+        <p>
+            Enjoy your favourite food at your doorstep.
+            We provide fast and reliable delivery.
+        </p>
+
+        <img src="Delivery boy.jpg"
+             alt="Delivery Boy"
+             class="delivery-image">
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Email: foodiehub@gmail.com</p>
+
+        <p>Phone: 03001234567</p>
+
+        <p>Address: Faisalabad, Pakistan</p>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>© 2026 Foodie Hub. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <!-- JavaScript Connection -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
